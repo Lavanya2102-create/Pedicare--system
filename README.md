@@ -2,6 +2,9 @@
 
 A full-stack pediatric healthcare management web application powered by **Supabase** (Postgres 17, Supabase Auth, Row-Level Security, and Edge Functions), preserving the responsive visual design of the four original PediCare Office views and adding a fifth **Admin Dashboard**.
 
+Preview: [https://lavanya2102-create.github.io/Pedicare--system/]
+Try it on
+
 ---
 
 ## Quick Start (Local Development)
