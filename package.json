@@ -1,0 +1,16 @@
+{
+  "name": "pedicare-office",
+  "version": "1.0.0",
+  "description": "PediCare Office — Full-Stack Pediatric Healthcare Management System powered by Supabase",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "seed": "node scripts/seed.mjs",
+    "test": "node tests/e2e-test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.49.1"
+  }
+}
